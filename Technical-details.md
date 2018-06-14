@@ -1,8 +1,8 @@
 # Variable descriptions
-German meaning in italics.
+German meaning in parenthesis.
 <dl>
-  <dt>DBH (<i>BHD</i>)</dt>
+  <dt>DBH (BHD)</dt>
   <dd>Diameter at Breast Height</dd>
-  <dt>site index (_Bonität_)</dt>
+  <dt>site index (Bonität)</dt>
   <dd>Fertility or performance of a site/stand</dd>
 </dl>
